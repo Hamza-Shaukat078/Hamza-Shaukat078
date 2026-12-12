@@ -158,16 +158,10 @@ Browser-based SOC dashboard for phishing-email analysis and IOC scanning — Vir
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hamza-Shaukat078&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0a0a0a&title_color=ff2a3d&text_color=ddd3d3&icon_color=ffaa00&ring_color=ff2a3d" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Hamza-Shaukat078&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ff2a3d&text_color=ddd3d3&icon_color=ffaa00&ring_color=ff2a3d" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Hamza-Shaukat078&hide_border=true&background=0a0a0a&ring=ff2a3d&fire=ffaa00&currStreakLabel=ffaa00&currStreakNum=ddd3d3&sideLabels=ff2a3d&sideNums=ddd3d3&dates=857575" height="165"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-Shaukat078&layout=compact&hide_border=true&langs_count=10&bg_color=0a0a0a&title_color=ff2a3d&text_color=ddd3d3" height="165"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hamza-Shaukat078&hide_border=true&area=true&bg_color=0a0a0a&color=ff2a3d&line=ff2a3d&point=ffaa00&area_color=ff2a3d" height="165"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Hamza-Shaukat078&theme=alduin&no-frame=true&row=1&column=7&margin-w=8" width="100%"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details.svg?username=Hamza-Shaukat078&theme=gruvbox" height="140"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time.svg?username=Hamza-Shaukat078&theme=gruvbox&utcOffset=5" height="140"/>
 
 </div>
 
