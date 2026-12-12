@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" font-family="'Courier New',Courier,monospace">
+<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><style>
+.blip{opacity:.08;animation:blip 5s linear infinite}
+@keyframes blip{0%{opacity:1}55%{opacity:.4}100%{opacity:.08}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 5s linear infinite}
+@keyframes ring{0%{transform:scale(.6);opacity:.9}30%{transform:scale(2.6);opacity:0}100%{opacity:0}}
+.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+</style></defs>
+<rect width="400" height="400" rx="6" fill="#140f0f" stroke="#ff2a3d" stroke-opacity=".3"/>
+<text x="20" y="30" font-size="12" fill="#ff2a3d" letter-spacing="3">THREAT RADAR</text><circle cx="376" cy="26" r="4" fill="#ff2a3d" class="blink"/><text x="364" y="30" font-size="10" fill="#857575" text-anchor="end" letter-spacing="2">SIMULATED</text>
+<circle cx="200" cy="215" r="50" fill="none" stroke="#ff2a3d" stroke-opacity=".28"/>
+<circle cx="200" cy="215" r="100" fill="none" stroke="#ff2a3d" stroke-opacity=".28"/>
+<circle cx="200" cy="215" r="150" fill="none" stroke="#ff2a3d" stroke-opacity=".28"/>
+<path d="M50 215H350M200 65V365" stroke="#ff2a3d" stroke-opacity=".2"/>
+<path d="M200.0 65.0L200.0 58.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M275.0 85.1L278.5 79.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M329.9 140.0L336.0 136.5" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M350.0 215.0L357.0 215.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M329.9 290.0L336.0 293.5" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M275.0 344.9L278.5 351.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M200.0 365.0L200.0 372.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M125.0 344.9L121.5 351.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M70.1 290.0L64.0 293.5" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M50.0 215.0L43.0 215.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M70.1 140.0L64.0 136.5" stroke="#ff2a3d" stroke-opacity=".5"/>
+<path d="M125.0 85.1L121.5 79.0" stroke="#ff2a3d" stroke-opacity=".5"/>
+<g><path d="M200 215L174.0 67.3A150 150 0 0 1 200.0 65.0Z" fill="#ff2a3d" fill-opacity="0.26"/><path d="M200 215L148.7 74.0A150 150 0 0 1 174.0 67.3Z" fill="#ff2a3d" fill-opacity="0.19"/><path d="M200 215L125.0 85.1A150 150 0 0 1 148.7 74.0Z" fill="#ff2a3d" fill-opacity="0.13"/><path d="M200 215L103.6 100.1A150 150 0 0 1 125.0 85.1Z" fill="#ff2a3d" fill-opacity="0.08"/><path d="M200 215L85.1 118.6A150 150 0 0 1 103.6 100.1Z" fill="#ff2a3d" fill-opacity="0.04"/><path d="M200 215L200.0 65.0" stroke="#ff2a3d" stroke-width="2" filter="url(#glow)"/><animateTransform attributeName="transform" type="rotate" from="0 200 215" to="360 200 215" dur="5s" repeatCount="indefinite"/></g>
+<g class="blip" style="animation-delay:0.39s"><circle class="ring" cx="244.6" cy="131.1" r="4" fill="none" stroke="#ff2a3d" style="animation-delay:0.39s"/><circle cx="244.6" cy="131.1" r="4" fill="#ff2a3d" filter="url(#glow)"/><text x="254.6" y="135.1" font-size="10" fill="#ff2a3d" text-anchor="start">203.0.113.4</text></g>
+<g class="blip" style="animation-delay:1.04s"><circle class="ring" cx="315.9" cy="183.9" r="4" fill="none" stroke="#ffaa00" style="animation-delay:1.04s"/><circle cx="315.9" cy="183.9" r="4" fill="#ffaa00" filter="url(#glow)"/><text x="325.9" y="187.9" font-size="10" fill="#ffaa00" text-anchor="start">10.0.4.17</text></g>
+<g class="blip" style="animation-delay:1.94s"><circle class="ring" cx="238.6" cy="261.0" r="4" fill="none" stroke="#ff2a3d" style="animation-delay:1.94s"/><circle cx="238.6" cy="261.0" r="4" fill="#ff2a3d" filter="url(#glow)"/><text x="248.6" y="265.0" font-size="10" fill="#ff2a3d" text-anchor="start">phish.exe</text></g>
+<g class="blip" style="animation-delay:2.78s"><circle class="ring" cx="157.2" cy="332.5" r="4" fill="none" stroke="#ffaa00" style="animation-delay:2.78s"/><circle cx="157.2" cy="332.5" r="4" fill="#ffaa00" filter="url(#glow)"/><text x="147.2" y="336.5" font-size="10" fill="#ffaa00" text-anchor="end">WAF:SQLi</text></g>
+<g class="blip" style="animation-delay:3.64s"><circle class="ring" cx="110.9" cy="227.5" r="4" fill="none" stroke="#ffaa00" style="animation-delay:3.64s"/><circle cx="110.9" cy="227.5" r="4" fill="#ffaa00" filter="url(#glow)"/><text x="100.9" y="231.5" font-size="10" fill="#ffaa00" text-anchor="end">vpn-gw</text></g>
+<g class="blip" style="animation-delay:4.42s"><circle class="ring" cx="114.4" cy="119.9" r="4" fill="none" stroke="#ff2a3d" style="animation-delay:4.42s"/><circle cx="114.4" cy="119.9" r="4" fill="#ff2a3d" filter="url(#glow)"/><text x="104.4" y="123.9" font-size="10" fill="#ff2a3d" text-anchor="end">C2 beacon</text></g>
+<circle cx="200" cy="215" r="4" fill="#ff2a3d"/>
+<text x="20" y="382" font-size="10" fill="#857575" letter-spacing="2">6 CONTACTS // 3 HOSTILE // 3 UNDER REVIEW</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="36" viewBox="0 0 1000 36" font-family="'Courier New',Courier,monospace">
+<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><style>.pulse{animation:pu 1.6s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.35}50%{opacity:1}}</style></defs>
+<path d="M0 18 H380 L395 18 L405 6 L418 30 L430 10 L440 18 H1000" fill="none" stroke="#ff2a3d" stroke-opacity=".22" stroke-width="1.5"/>
+<path d="M0 18 H380 L395 18 L405 6 L418 30 L430 10 L440 18 H1000" pathLength="1000" fill="none" stroke="#ff2a3d" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="90 910" filter="url(#glow)"><animate attributeName="stroke-dashoffset" from="90" to="-910" dur="3.2s" repeatCount="indefinite"/></path>
+<path d="M0 18 H380 L395 18 L405 6 L418 30 L430 10 L440 18 H1000" pathLength="1000" fill="none" stroke="#ffaa00" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="40 960"><animate attributeName="stroke-dashoffset" from="500" to="-500" dur="4.4s" repeatCount="indefinite"/></path>
+<rect x="2" y="14" width="8" height="8" fill="#ff2a3d" transform="rotate(45 6 18)" class="pulse"/>
+<rect x="990" y="14" width="8" height="8" fill="#ff2a3d" transform="rotate(45 994 18)" class="pulse"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" font-family="'Courier New',Courier,monospace">
+<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><style>.pulse{animation:pu 1.2s ease-in-out infinite}@keyframes pu{0%,100%{opacity:.5}50%{opacity:1}}</style></defs>
+<rect width="1000" height="210" rx="6" fill="#140f0f" stroke="#ff2a3d" stroke-opacity=".3"/>
+<text x="20" y="28" font-size="12" fill="#ff2a3d" letter-spacing="3">CYBER KILL CHAIN // DETECT &amp; DISRUPT</text>
+<path d="M96.0 95H187.3" stroke="#ff2a3d" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M239.3 95H330.7" stroke="#ff2a3d" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M382.7 95H474.0" stroke="#ff2a3d" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M526.0 95H617.3" stroke="#ff2a3d" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M669.3 95H760.7" stroke="#ff2a3d" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M812.7 95H904.0" stroke="#ff2a3d" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 4"/>
+<circle cx="70.0" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="70.0" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">1</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0571;0.0721;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="70.0" cy="95" r="24" fill="#ff2a3d" fill-opacity="0.22" stroke="#ff2a3d" stroke-width="2.5" filter="url(#glow)"/><text x="70.0" y="100" font-size="15" fill="#ff2a3d" text-anchor="middle" font-weight="700">1</text></g>
+<text x="70.0" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">RECON</text>
+<text x="70.0" y="163" font-size="10" fill="#857575" text-anchor="middle">nmap · osint</text>
+<circle cx="213.3" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="213.3" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">2</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1500;0.1650;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="213.3" cy="95" r="24" fill="#ff2a3d" fill-opacity="0.22" stroke="#ff2a3d" stroke-width="2.5" filter="url(#glow)"/><text x="213.3" y="100" font-size="15" fill="#ff2a3d" text-anchor="middle" font-weight="700">2</text></g>
+<text x="213.3" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">WEAPONIZE</text>
+<text x="213.3" y="163" font-size="10" fill="#857575" text-anchor="middle">payload build</text>
+<circle cx="356.7" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="356.7" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">3</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2429;0.2579;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="356.7" cy="95" r="24" fill="#ff2a3d" fill-opacity="0.22" stroke="#ff2a3d" stroke-width="2.5" filter="url(#glow)"/><text x="356.7" y="100" font-size="15" fill="#ff2a3d" text-anchor="middle" font-weight="700">3</text></g>
+<text x="356.7" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">DELIVER</text>
+<text x="356.7" y="163" font-size="10" fill="#857575" text-anchor="middle">phishing mail</text>
+<circle cx="500.0" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="500.0" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">4</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3357;0.3507;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="500.0" cy="95" r="24" fill="#ffaa00" fill-opacity="0.08" stroke="#ffaa00" stroke-width="2.5" filter="url(#glow)" stroke-dasharray="5 4"/><text x="500.0" y="100" font-size="15" fill="#ffaa00" text-anchor="middle" font-weight="700">4</text></g>
+<text x="500.0" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">EXPLOIT</text>
+<text x="500.0" y="163" font-size="10" fill="#857575" text-anchor="middle">CVE / macro</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3357;0.3507;0.94;1" dur="14s" repeatCount="indefinite"/><text x="500.0" y="183" font-size="10" fill="#ffaa00" text-anchor="middle" letter-spacing="2">BLOCKED</text><path d="M483.0 78L517.0 112M517.0 78L483.0 112" stroke="#ffaa00" stroke-opacity=".7" stroke-width="2"/></g>
+<circle cx="643.3" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="643.3" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">5</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4286;0.4436;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="643.3" cy="95" r="24" fill="#ffaa00" fill-opacity="0.08" stroke="#ffaa00" stroke-width="2.5" filter="url(#glow)" stroke-dasharray="5 4"/><text x="643.3" y="100" font-size="15" fill="#ffaa00" text-anchor="middle" font-weight="700">5</text></g>
+<text x="643.3" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">INSTALL</text>
+<text x="643.3" y="163" font-size="10" fill="#857575" text-anchor="middle">DLL side-load</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4286;0.4436;0.94;1" dur="14s" repeatCount="indefinite"/><text x="643.3" y="183" font-size="10" fill="#ffaa00" text-anchor="middle" letter-spacing="2">BLOCKED</text><path d="M626.3 78L660.3 112M660.3 78L626.3 112" stroke="#ffaa00" stroke-opacity=".7" stroke-width="2"/></g>
+<circle cx="786.7" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="786.7" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">6</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5214;0.5364;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="786.7" cy="95" r="24" fill="#ffaa00" fill-opacity="0.08" stroke="#ffaa00" stroke-width="2.5" filter="url(#glow)" stroke-dasharray="5 4"/><text x="786.7" y="100" font-size="15" fill="#ffaa00" text-anchor="middle" font-weight="700">6</text></g>
+<text x="786.7" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">C2</text>
+<text x="786.7" y="163" font-size="10" fill="#857575" text-anchor="middle">beacon</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5214;0.5364;0.94;1" dur="14s" repeatCount="indefinite"/><text x="786.7" y="183" font-size="10" fill="#ffaa00" text-anchor="middle" letter-spacing="2">BLOCKED</text><path d="M769.7 78L803.7 112M803.7 78L769.7 112" stroke="#ffaa00" stroke-opacity=".7" stroke-width="2"/></g>
+<circle cx="930.0" cy="95" r="24" fill="#070707" stroke="#857575" stroke-opacity=".6" stroke-width="2"/>
+<text x="930.0" y="100" font-size="15" fill="#857575" text-anchor="middle" font-weight="700">7</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6143;0.6293;0.94;1" dur="14s" repeatCount="indefinite"/><circle cx="930.0" cy="95" r="24" fill="#ffaa00" fill-opacity="0.08" stroke="#ffaa00" stroke-width="2.5" filter="url(#glow)" stroke-dasharray="5 4"/><text x="930.0" y="100" font-size="15" fill="#ffaa00" text-anchor="middle" font-weight="700">7</text></g>
+<text x="930.0" y="147" font-size="13" fill="#ddd3d3" text-anchor="middle" font-weight="700" letter-spacing="1">ACTIONS</text>
+<text x="930.0" y="163" font-size="10" fill="#857575" text-anchor="middle">exfil · impact</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6143;0.6293;0.94;1" dur="14s" repeatCount="indefinite"/><text x="930.0" y="183" font-size="10" fill="#ffaa00" text-anchor="middle" letter-spacing="2">BLOCKED</text><path d="M913.0 78L947.0 112M947.0 78L913.0 112" stroke="#ffaa00" stroke-opacity=".7" stroke-width="2"/></g>
+<circle cy="95" r="5" fill="#ff2a3d" filter="url(#glow)" opacity="0"><animate attributeName="cx" values="70.0;70.0;356.66;356.66" keyTimes="0;0.0571;0.2429;1" dur="14s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0571;0.0671;0.2429;0.2529;1" dur="14s" repeatCount="indefinite"/></circle>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2857;0.3007;0.94;1" dur="14s" repeatCount="indefinite"/><rect x="294.7" y="44" width="124" height="22" fill="#ffaa00" fill-opacity=".15" stroke="#ffaa00"/><text x="356.7" y="59" font-size="11" fill="#ffaa00" text-anchor="middle" letter-spacing="2" class="pulse">SOC ALERT L12</text><path d="M356.7 66V69" stroke="#ffaa00" stroke-dasharray="3 3"/></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3714;0.3864;0.94;1" dur="14s" repeatCount="indefinite"/><text x="980" y="194" font-size="12" fill="#ffaa00" text-anchor="end" letter-spacing="2">&gt; escalated to L2 · attacker contained before EXPLOIT</text></g>
+</svg>
